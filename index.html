@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Favorite Person ❤️</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-pink-100 min-h-screen flex items-center justify-center overflow-hidden font-sans">
+
+    <div id="main-card" class="text-center p-8 bg-white/80 backdrop-blur-md rounded-3xl shadow-xl border-4 border-white max-w-lg w-full mx-4 z-10 transition-all duration-500">
+        
+        <div id="question-section">
+            <div class="relative inline-block mb-6">
+                <div class="text-8xl teddy-float">🧸</div>
+                <div class="absolute -top-4 -right-4 text-3xl animate-bounce">❤️</div>
+            </div>
+
+            <h1 class="text-3xl md:text-4xl font-bold text-pink-600 mb-8 px-2">
+                Will you be my valentine?
+            </h1>
+
+            <div id="button-container" class="flex flex-col sm:flex-row items-center justify-center gap-6 mt-10 min-h-[60px]">
+                <button id="yesBtn" class="bg-pink-500 hover:bg-pink-600 text-white px-12 py-3 rounded-full font-bold text-xl shadow-lg transform active:scale-95 transition-all">
+                    Yes!
+                </button>
+                <button id="noBtn" class="bg-gray-400 text-white px-12 py-3 rounded-full font-bold text-xl shadow-lg transition-all duration-200">
+                    No
+                </button>
+            </div>
+        </div>
+
+        <div id="success-section" class="hidden opacity-0">
+            <div class="text-7xl mb-6 bounce-in">🌹</div>
+            <h2 class="text-3xl font-bold text-pink-600 mb-4">You've Made Me the Happiest! ❤️</h2>
+            
+            <div class="bg-white/50 p-6 rounded-2xl shadow-inner border border-pink-100 mb-6">
+                <p class="text-gray-700 text-lg leading-relaxed italic text-left">
+                    "Every moment with you feels like a beautiful dream I never want to wake up from. 
+                    You are my best friend, my greatest support, and the person who makes my world 
+                    so much brighter just by being in it. <br><br>
+                    I can't wait to create a thousand more memories with you, starting with 
+                    this Valentine's Day. You are my everything... <br><br>
+                    <span class="text-2xl font-bold text-pink-500 not-italic block text-center">I Love You! ❤️</span>"
+                </p>
+            </div>
+
+            <div class="flex justify-center gap-6 mb-4">
+                <div class="flower"><div class="petal"></div><div class="stem"></div></div>
+                <div class="flower scale-125"><div class="petal bg-pink-400"></div><div class="stem"></div></div>
+                <div class="flower"><div class="petal"></div><div class="stem"></div></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="heart-container" class="fixed inset-0 pointer-events-none"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

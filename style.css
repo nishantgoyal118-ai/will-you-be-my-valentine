@@ -1,0 +1,39 @@
+/* Teddy Floating Animation */
+@keyframes teddyFloat {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(3deg); }
+}
+.teddy-float { animation: teddyFloat 3s ease-in-out infinite; }
+
+/* CSS Digital Flowers */
+.flower { position: relative; width: 30px; height: 80px; }
+.petal { 
+    width: 30px; height: 30px; background: #fb7185; 
+    border-radius: 50% 50% 0 50%; transform: rotate(45deg); 
+}
+.stem { 
+    width: 4px; height: 50px; background: linear-gradient(to bottom, #4ade80, #166534);
+    margin: -5px auto 0; border-radius: 2px; 
+}
+
+/* Falling Hearts */
+.heart {
+    position: fixed;
+    top: -10vh;
+    font-size: 1.5rem;
+    pointer-events: none;
+    animation: fall linear forwards;
+    z-index: 0;
+}
+@keyframes fall {
+    to { transform: translateY(110vh) rotate(360deg); }
+}
+
+/* Success Rose Bounce */
+.bounce-in { animation: bounce 1s infinite alternate; }
+@keyframes bounce { 
+    from { transform: scale(1); } 
+    to { transform: scale(1.2); } 
+}
+
+.opacity-100 { opacity: 1 !important; }
